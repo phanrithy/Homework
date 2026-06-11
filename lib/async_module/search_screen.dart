@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'product_screen.dart';
 import 'dark_logic.dart';
 import 'gridstyle_logic.dart';
 import 'package:provider/provider.dart';
